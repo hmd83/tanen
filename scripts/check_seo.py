@@ -45,7 +45,8 @@ KEYWORDS = {
     'ar': ['ميزان خلايا', 'ميزان خلية نحل lora', 'مراقبة خلايا النحل عن بعد', 'lorawan', 'apache'],
 }
 DIRS = {'de': 'ltr', 'en': 'ltr', 'ar': 'rtl'}
-LD_TYPES = ['WebSite', 'Organization', 'Product', 'WebPage']
+LD_TYPES = ['WebSite', 'Organization', 'SoftwareSourceCode', 'WebPage']
+ICONS = ['/favicon.ico', '/favicon-96x96.png', '/apple-touch-icon.png']
 MAX_TITLE = 65
 MAX_DESC = 170
 
@@ -210,6 +211,9 @@ for path, lang in PAGES.items():
                 if n.get('@type') == 'BlogPosting':
                     check(bool(n.get('author') and n.get('datePublished')),
                           f'{path}: BlogPosting nur mit author und datePublished')
+                if n.get('@type') == 'Product':
+                    check(bool(n.get('offers') or n.get('review') or n.get('aggregateRating')),
+                          f'{path}: Product nur mit offers, review oder aggregateRating')
         except json.JSONDecodeError as e:
             check(False, f'{path}: JSON-LD kaputt ({e})')
     else:
@@ -219,6 +223,9 @@ for path, img in images.items():
     code = fetch(img[len(PROD):])[0] if img.startswith(PROD) else 'nicht auf ' + PROD
     check(code == 200, f'{path}: og:image erreichbar (HTTP {code})')
 check(len(set(images.values())) == len(images), 'og:image je Sprache eigen')
+
+for icon in ICONS:
+    check(fetch(icon)[0] == 200, f'Icon {icon}: HTTP 200')
 
 targets = sorted(set(HREFLANG.values()))
 for t in dict.fromkeys(targets):
@@ -234,6 +241,8 @@ if status['/sitemap.xml'][0] == 200:
         for path in PAGES:
             check(PROD + path in locs, f'/sitemap.xml: enthaelt {PROD + path}')
         check(PROD + '/phone-demo.html' not in locs, '/sitemap.xml: keine noindex-Seite (phone-demo)')
+        for legal in LEGAL:
+            check(PROD + legal not in locs, f'/sitemap.xml: keine Pflichtseite ({legal})')
         for loc in locs:
             path = loc[len(PROD):] if loc.startswith(PROD) else loc
             if path not in status or status[path][0] != 200:

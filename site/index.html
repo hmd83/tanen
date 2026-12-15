@@ -24,10 +24,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <meta name="color-scheme" content="light">
 <meta name="theme-color" content="#ffffff">
+<meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="description" id="metaDesc" content="Digitale Stockwaage für die Imkerei: Die LoRaWAN-Bienenstockwaage wiegt den Stock, misst die Temperatur und funkt per LoRa. Jahre mit einer Batterie, kein Abo.">
 <meta name="author" content="Hussein Daj">
 <meta name="keywords" content="Stockwaage, LoRaWAN-Stockwaage, LoRa-Stockwaage, Bienenstockwaage, digitale Stockwaage, Bienenwaage, Imkerei, Open Source, BEEP, beelogger, The Things Network, TanenBase">
-<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon-96x96.png" type="image/png" sizes="96x96">
+<link rel="icon" href="/logo.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="canonical" href="https://tanen.eu/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://tanen.eu/">
@@ -91,7 +95,18 @@
       },
       "sameAs": [
         "https://github.com/hmd83/tanen"
-      ]
+      ],
+      "hasCertification": {
+        "@type": "Certification",
+        "name": "Open Source Hardware Certification",
+        "certificationIdentification": "DE000178",
+        "issuedBy": {
+          "@type": "Organization",
+          "name": "Open Source Hardware Association",
+          "url": "https://www.oshwa.org/"
+        },
+        "url": "https://certification.oshwa.org/de000178.html"
+      }
     },
     {
       "@type": "Person",
@@ -123,37 +138,16 @@
       ]
     },
     {
-      "@type": "Product",
-      "@id": "https://tanen.eu/#product",
+      "@type": "SoftwareSourceCode",
+      "@id": "https://tanen.eu/#tanenbase",
       "name": "TanenBase",
-      "description": "Digitale LoRaWAN-Stockwaage (Bienenstockwaage) für die Imkerei: wiegt den Bienenstock, misst die Temperatur und funkt per LoRa. Rechnerisch rund 4,5 Jahre mit drei AAA-Lithiumzellen, kein Abo, zertifizierte Open Source Hardware.",
-      "category": "Stockwaage",
+      "description": "Digitale LoRaWAN-Stockwaage (Bienenstockwaage) für die Imkerei: wiegt den Bienenstock, misst die Temperatur und funkt per LoRa. Rechnerisch rund 4,5 Jahre mit drei AAA-Lithiumzellen, kein Abo, zertifizierte Open Source Hardware. Die Daten gehen über The Things Network an BEEP, beelogger und b.tree.",
       "url": "https://tanen.eu/",
       "image": [
         "https://tanen.eu/media/buehl-hive.jpg",
         "https://tanen.eu/media/wintersdorf-stockwaage.jpg",
         "https://tanen.eu/media/enclosure.jpg"
       ],
-      "brand": {
-        "@id": "https://tanen.eu/#tanen"
-      },
-      "hasCertification": {
-        "@type": "Certification",
-        "name": "Open Source Hardware Certification",
-        "certificationIdentification": "DE000178",
-        "issuedBy": {
-          "@type": "Organization",
-          "name": "Open Source Hardware Association",
-          "url": "https://www.oshwa.org/"
-        },
-        "url": "https://certification.oshwa.org/de000178.html"
-      }
-    },
-    {
-      "@type": "SoftwareSourceCode",
-      "@id": "https://tanen.eu/#tanenbase",
-      "name": "TanenBase",
-      "description": "Offene Stockwaage (Bienenwaage) auf LoRaWAN-Basis: wiegt den Bienenstock, misst die Temperatur und läuft jahrelang auf einer Batterie. Die Daten gehen über The Things Network an BEEP und beelogger.",
       "keywords": "Stockwaage, LoRaWAN-Stockwaage, LoRa-Stockwaage, Bienenstockwaage, digitale Stockwaage, Bienenwaage, Imkerei, Open Source, BEEP, beelogger, The Things Network, TanenBase",
       "codeRepository": "https://github.com/hmd83/tanen",
       "license": "https://www.apache.org/licenses/LICENSE-2.0",
@@ -161,6 +155,9 @@
       "isAccessibleForFree": true,
       "author": {
         "@id": "https://tanen.eu/#hussein-daj"
+      },
+      "publisher": {
+        "@id": "https://tanen.eu/#tanen"
       },
       "subjectOf": [
         {
@@ -189,15 +186,19 @@
       "name": "Digitale LoRaWAN-Stockwaage für die Imkerei – TanenBase",
       "description": "Digitale Stockwaage für die Imkerei: Die LoRaWAN-Bienenstockwaage wiegt den Stock, misst die Temperatur und funkt per LoRa. Jahre mit einer Batterie, kein Abo.",
       "inLanguage": "de",
+      "dateModified": "2026-12-15",
       "isPartOf": {
         "@id": "https://tanen.eu/#website"
       },
+      "mainEntity": {
+        "@id": "https://tanen.eu/#tanenbase"
+      },
       "about": [
         {
-          "@id": "https://tanen.eu/#product"
+          "@id": "https://tanen.eu/#tanenbase"
         },
         {
-          "@id": "https://tanen.eu/#tanenbase"
+          "@id": "https://tanen.eu/#tanen"
         }
       ],
       "primaryImageOfPage": {
@@ -1372,6 +1373,7 @@ footer p{font-size:.98rem;color:var(--dim)}
            steht aber nur hier, nicht ueber dem Bild selbst. -->
       <span><span data-i18n="photoBy">Foto</span>: <a href="https://pixabay.com/users/xiserge-15871962/?utm_source=link-attribution&amp;utm_medium=referral&amp;utm_campaign=image&amp;utm_content=7996596" rel="noopener">xiSerge</a> / <a href="https://pixabay.com//?utm_source=link-attribution&amp;utm_medium=referral&amp;utm_campaign=image&amp;utm_content=7996596" rel="noopener">Pixabay</a></span>
       <span><span data-i18n="mapBy">Karte Wintersdorf</span>: © <a href="https://www.openstreetmap.org/copyright" rel="noopener">OpenStreetMap</a></span>
+      <span><a href="/" hreflang="de" lang="de">Deutsch</a> · <a href="/en/" hreflang="en" lang="en">English</a> · <a href="/ar/" hreflang="ar" lang="ar">العربية</a></span>
       <span><a href="impressum.html" data-i18n="footImprint">Impressum</a> · <a href="datenschutz.html" data-i18n="footPrivacy">Datenschutz</a> · <button type="button" class="linkbtn" id="consentOpen" data-i18n="footCookies">Cookie-Einstellungen</button></span>
       <span>&copy; 2026 TanenBase <span data-i18n="byLine">von</span> <a href="https://linkedin.com/in/hussein-daj-787196202/" rel="noopener" target="_blank">Hussein Daj</a></span>
     </div>

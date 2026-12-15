@@ -1,4 +1,6 @@
-# Canonical host + HTTPS (tanen.eu, no www)
+# Canonical host + HTTPS (only https://tanen.eu, no www, no mirror domains like tanen.org)
+ErrorDocument 404 /404.html
+
 <IfModule mod_rewrite.c>
   RewriteEngine On
 
@@ -8,20 +10,42 @@
   RewriteCond %{REQUEST_FILENAME} -d
   RewriteRule ^(.*[^/])$ https://tanen.eu/$1/ [R=301,L]
 
-  # Alte Sprachadressen ?lang=en / ?lang=ar (frueher hreflang-Ziele) auf die
-  # eigene Seite der Sprache. Das "?" am Ende verwirft die Abfrage.
+  # Alte Sprachadressen ?lang=en / ?lang=ar / ?lang=de auf die kanonische
+  # Sprachseite. Das "?" am Ende verwirft die Abfrage.
   RewriteCond %{QUERY_STRING} (^|&)lang=(en|ar)(&|$)
   RewriteRule ^(index\.html)?$ https://tanen.eu/%2/? [R=301,L]
 
-  # index.html der drei Sprachseiten auf die Ordneradresse. Nur echte
-  # Anfragen (THE_REQUEST), nicht die interne Weiterleitung durch
-  # DirectoryIndex; setup/ bleibt unberuehrt.
-  RewriteCond %{THE_REQUEST} \s/+((en|ar)/)?index\.html[\s?]
-  RewriteRule ^((en|ar)/)?index\.html$ https://tanen.eu/$1 [R=301,L]
+  RewriteCond %{QUERY_STRING} (^|&)lang=de(&|$)
+  RewriteRule ^(index\.html)?$ https://tanen.eu/? [R=301,L]
 
+  # index.html auf die Ordneradresse. Nur echte Anfragen (THE_REQUEST),
+  # nicht die interne Weiterleitung durch DirectoryIndex.
+  RewriteCond %{THE_REQUEST} \s/+((en|ar|setup)/)?index\.html[\s?]
+  RewriteRule ^((en|ar|setup)/)?index\.html$ https://tanen.eu/$1 [R=301,L]
+
+  # HTTP oder jeder fremde Host (www.tanen.eu, tanen.org, www.tanen.org, ...)
+  # mit einem einzigen 301-Sprung auf https://tanen.eu/.
   RewriteCond %{HTTPS} off
   RewriteCond %{HTTP:X-Forwarded-Proto} !https [NC]
   RewriteRule ^(.*)$ https://tanen.eu/$1 [R=301,L]
-  RewriteCond %{HTTP_HOST} ^www\.tanen\.eu$ [NC]
+
+  RewriteCond %{HTTP_HOST} !^tanen\.eu$ [NC]
   RewriteRule ^(.*)$ https://tanen.eu/$1 [R=301,L]
+</IfModule>
+
+<IfModule mod_headers.c>
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+
+  <Files "phone-demo.html">
+    Header set X-Robots-Tag "noindex, nofollow"
+  </Files>
+
+  <FilesMatch "\.(ico|png|jpe?g|webp|svg|woff2?)$">
+    Header set Cache-Control "public, max-age=31536000"
+  </FilesMatch>
+
+  <FilesMatch "\.(js|css)$">
+    Header set Cache-Control "public, max-age=604800"
+  </FilesMatch>
 </IfModule>
