@@ -11,6 +11,7 @@ the DS18B20 terminal block, and the battery connections.
 | `XIAO_nRF54L15_V1_Gerber/` | Gerbers + drill files (as fabricated) |
 | `XIAO_nRF54L15_V1_Gerber.zip` | Same, zipped for the fab house |
 | `simulation_image_top.png` / `_bottom.png` | 3D renders |
+| [`v0.2/`](v0.2/) | **Carrier v0.2**: same size and holes, JST-XH connectors, button connector, tanen.eu branding, QR → tanen.eu/setup. See [`v0.2/README.md`](v0.2/README.md) |
 
 ---
 
@@ -165,7 +166,9 @@ These do not affect the carrier board, but they change firmware behaviour:
 - The 470 µF low-ESR bulk capacitor on the battery rail is **mandatory**, not
   optional — the LoRa TX burst peaks around 92 mA and the chosen ER14505 AA
   Li-SOCl₂ cell is rated 100 mA continuous. See
-  [`docs/POWER_BUDGET.md`](../docs/POWER_BUDGET.md) §6.
+  [`docs/POWER_BUDGET.md`](../docs/POWER_BUDGET.md) §6. *This applies to the
+  ER14505 cell only. The deployed 3× AAA Li/FeS₂ pack does not need it, so
+  carrier v0.2 has no bulk cap.*
 - The battery input is wired straight to the XIAO **BAT** pin, i.e. the nPM1300
   VBAT input: **2.3 V min, 4.45 V max recommended, 5.5 V absolute**. Anything
   connected there must stay inside that window at fresh open-circuit *and* at
