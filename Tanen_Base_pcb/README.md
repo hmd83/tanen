@@ -75,7 +75,7 @@ pull-up R2 to +3V3** on **D0** — the net this carrier uses for the DS18B20
 
 **This is not optional and not a corner case: with K1/R2 fitted, 1-Wire does not
 read at all.** Observed on hardware. R2 lands in parallel with the carrier
-1-Wire pull-up R1 (47 kΩ, ~8.2 kΩ effective) on top of the switch stub loading; the exact
+1-Wire pull-up R1 (4.7 kΩ, ~3.2 kΩ effective) on top of the switch stub loading; the exact
 failure mechanism was not chased down because the cut fixes it outright.
 
 **The cut:** the single trace from the K1/R2 node to the D0 castellated pad on
