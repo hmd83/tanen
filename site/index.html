@@ -354,6 +354,8 @@ img{max-inline-size:100%;block-size:auto;display:block}
 .nav a.nav-setup{background:var(--accent);border-color:var(--accent-edge);color:var(--accent-ink)}
 .nav a.nav-setup:hover{background:#ffb61a}
 .nav a[aria-current="true"]{background:var(--accent-soft);border-color:var(--accent-edge);box-shadow:inset 0 -5px 0 var(--accent-edge)}
+/* Zehn Eintraege in einer Zeile, sonst rutscht "Einrichten" allein darunter. */
+@media (min-width:1160px){.nav ul{gap:7px}.nav a{padding-inline:9px}}
 
 /* Menue-Knopf, nur auf dem Handy. Mit Wort neben den drei Strichen -
    das Zeichen allein erkennt nicht jeder als Menue. */
@@ -785,6 +787,7 @@ footer p{font-size:.98rem;color:var(--dim)}
         <li><a href="#tech" data-i18n="navTech">Technik</a></li>
         <li><a href="#open" data-i18n="navOpen">Offen</a></li>
         <li><a href="#contact" data-i18n="navContact">Kontakt</a></li>
+        <li><a href="docs/de/" data-i18n="navDocs">Anleitung</a></li>
         <li><a class="nav-setup" href="setup/" data-i18n="navSetup">Einrichten</a></li>
       </ul>
     </nav>
@@ -1351,6 +1354,7 @@ footer p{font-size:.98rem;color:var(--dim)}
           <li><a href="#why" data-i18n="navWhy">Warum</a></li>
           <li><a href="#tech" data-i18n="navTech">Technik</a></li>
           <li><a href="#open" data-i18n="navOpen">Offen</a></li>
+          <li><a href="docs/de/" data-i18n="navDocs">Anleitung</a></li>
           <li><a href="setup/" data-i18n="navSetup">Einrichten</a></li>
         </ul>
       </div>
@@ -1415,7 +1419,7 @@ de: {
   brandSub:'Offene Stockwaage',
   navLabel:'Hauptbereiche', menu:'Menü',
   navFeat:'Was es kann', navBle:'Sensoren', navData:'Plattformen', navWhy:'Warum', navOpen:'Offen', navTech:'Technik', navContact:'Kontakt',
-  navSetup:'Einrichten', setupBtn:'Einrichtungsseite öffnen',
+  navDocs:'Anleitung', navSetup:'Einrichten', setupBtn:'Einrichtungsseite öffnen',
 
   heroTitle:'Ihr Bienenvolk gibt Ihnen Entwarnung.',
   heroLead:'TanenBase wiegt den Stock, misst die Temperatur und schickt die Werte per Funk zu Ihnen.',
