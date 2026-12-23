@@ -1105,9 +1105,9 @@ einmal und gibt beide Namenssätze zugleich aus — <code>weight_kg</code>/<code
 kennt. Mit Bluetooth-Sensoren wird der Rahmen je gehörtem Sensor 5 Byte länger;
 dann kommen <code>h</code>/<code>t_i</code>/<code>h_i</code>/<code>t_1</code> (BEEP) und
 <code>FeuchteOut</code>/<code>TempIn</code>/<code>FeuchteIn</code>/<code>TempIn2</code>/<code>FeuchteIn2</code> (beelogger) hinzu, und
-ein Außen-Sensor übernimmt <code>t</code>/<code>TempOut</code>. Der BEEP-Webhook muss die Gerätenummer zusätzlich explizit in der URL
-mitführen, sonst verwirft BEEP die Daten stillschweigend:
-<code>https://api.beep.nl/api/lora_sensors?key=&lt;DevEUI&gt;</code></p>
+ein Außen-Sensor übernimmt <code>t</code>/<code>TempOut</code>. Der BEEP-Webhook braucht keine Gerätenummer in der URL,
+ein Webhook genügt für alle Waagen:
+<code>https://api.beep.nl/api/lora_sensors</code></p>
 </blockquote>
 <h3>6.5 Weiterführende Hilfe</h3>
 <ul>

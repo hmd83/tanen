@@ -75,7 +75,7 @@ pull-up R2 to +3V3** on **D0** — the net this carrier uses for the DS18B20
 
 **This is not optional and not a corner case: with K1/R2 fitted, 1-Wire does not
 read at all.** Observed on hardware. R2 lands in parallel with the carrier
-1-Wire pull-up (~3.2 kΩ effective) on top of the switch stub loading; the exact
+1-Wire pull-up R1 (4.7 kΩ, ~3.2 kΩ effective) on top of the switch stub loading; the exact
 failure mechanism was not chased down because the cut fixes it outright.
 
 **The cut:** the single trace from the K1/R2 node to the D0 castellated pad on
@@ -162,9 +162,9 @@ These do not affect the carrier board, but they change firmware behaviour:
 
 - 2-layer board, standard 1.6 mm FR4, HASL or ENIG both fine.
 - No components on the bottom layer other than the silkscreen.
-- The 470 µF low-ESR bulk capacitor on the battery rail is **mandatory**, not
-  optional — the LoRa TX burst peaks around 92 mA and the chosen ER14505 AA
-  Li-SOCl₂ cell is rated 100 mA continuous. See
+- Carrier v0.1 has no bulk capacitor on the battery rail and does not need one
+  with the 3× AAA Li/FeS₂ pack. An ER14505 AA Li-SOCl₂ cell is a different case:
+  it is rated 100 mA continuous against a LoRa TX peak of about 92 mA. See
   [`docs/POWER_BUDGET.md`](../docs/POWER_BUDGET.md) §6.
 - The battery input is wired straight to the XIAO **BAT** pin, i.e. the nPM1300
   VBAT input: **2.3 V min, 4.45 V max recommended, 5.5 V absolute**. Anything

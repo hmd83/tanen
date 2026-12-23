@@ -308,17 +308,15 @@ servers. The older single-platform formatters
 [`tanen-beelogger-decoder.js`](ttndecoder/tanen-beelogger-decoder.js)) are kept
 for reference.
 
-**BEEP** ([beep.nl](https://beep.nl)) — the webhook base URL **must** carry the
-device key explicitly:
+**BEEP** ([beep.nl](https://beep.nl)) — webhook base URL:
 
 ```
-https://api.beep.nl/api/lora_sensors?key=<DevEUI>
+https://api.beep.nl/api/lora_sensors
 ```
 
-Without it BEEP decodes your payload perfectly and then silently drops it,
-because it falls back to a TTN Stack **V2** field (`payload_fields.hardware_serial`)
-that V3 webhooks do not send. This one cost real debugging time — see
-[`docs/PLAN.md`](docs/PLAN.md) Sprint 14.
+No `?key=` is needed, so one webhook serves the whole TTN application. BEEP did
+need the key in July 2026; [`docs/PLAN.md`](docs/PLAN.md) Sprint 14 records that
+history.
 
 **beelogger** ([beelogger.de](https://beelogger.de)) — the community server
 takes the `Gewicht` / `TempOut` / `VBatt` names its own payload formatter uses,
@@ -342,9 +340,8 @@ Both platforms are confirmed receiving from the unified decoder.
 ## Hardware
 
 The carrier board is a passive breakout: XIAO socket, Wio-SX1262 socket, screw
-terminals for the load cell and the DS18B20, battery input, and the bulk
-capacitor. KiCad sources and fabricated gerbers are in
-[`Tanen_Base_pcb/`](Tanen_Base_pcb/).
+terminals for the load cell and the DS18B20, and the battery input. KiCad
+sources and fabricated gerbers are in [`Tanen_Base_pcb/`](Tanen_Base_pcb/).
 
 ![Assembled node](media/Tanen%20base%20assambled.jpg)
 

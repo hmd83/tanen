@@ -278,7 +278,7 @@ the input-voltage deviation above.
 
 | Cell type | Max continuous | Max pulse | OK for 91 mA peak? |
 |---|---|---|---|
-| **ER14505 AA bobbin** | **100 mA** | **200 mA** | **marginal — 470 µF bulk cap is mandatory** |
+| **ER14505 AA bobbin** | **100 mA** | **200 mA** | **marginal — needs a 470 µF low-ESR bulk cap, which carrier v0.1 does not have** |
 | ER17505 A bobbin | 180 mA | 400 mA | OK |
 | ER26500 C bobbin | 230 mA | 400 mA | OK |
 | ER34615 D bobbin | 250 mA | 500 mA | OK |
@@ -294,13 +294,12 @@ for camera-flash duty, and 91 mA is nowhere near its limit.
 
 ⚠️ The **ER14505 was the marginal row** — 91 mA peak against a 100 mA continuous
 / 200 mA pulse rating — and that is the constraint the deployed AAA pack removes.
-Keep the 470 µF low-ESR bulk cap anyway: it is also what holds the rail up
-through the TX burst across three series cells and their contact resistance.
+Carrier v0.1 runs this pack without a bulk capacitor.
 
 **Passivation** (Li-SOCl₂ only — **does not apply to the deployed Li/FeS₂
 pack**): after long storage, R_int can rise from ~80 mΩ → 1–10 Ω → first-TX
 voltage sag → join fail. Retained for anyone running the §5.1 cell. Mitigations:
-- 470 µF low-ESR bulk cap on Vbat rail (mandatory, see above)
+- 470 µF low-ESR bulk cap on Vbat rail (for the ER14505 only, see above)
 - **Tadiran PulsesPlus TLP-93111 (AA, HLC)** — drop-in AA replacement, no
   passivation by design, huge pulse margin; costs ~1.2 y of life (§5). Take this
   if units may sit in storage > 6 months before deployment.
@@ -428,7 +427,6 @@ module schematic before any BAT-side change.
   assembly reject cells above ~1.80 V (§5.2)?
 - Re-run the PPK2 capture **at 4.5 V** — every charge figure here is a 3.6 V
   measurement, and §5's conservative life numbers assume no buck scaling (§7).
-- Bulk cap 470 µF confirmed low-ESR and rated for the 91 mA pulse?
 - Depassivation step in the production/deploy procedure?
 
 ---
