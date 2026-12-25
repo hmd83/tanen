@@ -8,7 +8,8 @@ fertige Seite. Damit sie nicht wieder auseinanderlaufen, wird verglichen:
   - derselbe <style>-Block, Byte fuer Byte
   - dieselben Kopf-Tags (meta/link nach name, property, rel, hreflang)
   - dasselbe Geruest: Elemente mit id, class, role, dir, lang, data-i18n*
-    und internen Links (../ abgezogen); nur Flagge und Name der eigenen
+    und internen Links (../ abgezogen, docs/, docs/de/ und docs/ar/
+    gelten als derselbe Link); nur Flagge und Name der eigenen
     Sprache im Sprachknopf duerfen abweichen
   - dasselbe Skript bis auf das Woerterbuch und PAGE_LANG
   - ein Woerterbuch je Seite, in ihrer Sprache, mit denselben Schluesseln
@@ -35,6 +36,10 @@ PAGES = {'de': 'index.html', 'en': 'en/index.html', 'ar': 'ar/index.html'}
 DIRS = {'de': 'ltr', 'en': 'ltr', 'ar': 'rtl'}
 KEEP = ('id', 'class', 'role', 'dir', 'lang', 'data-i18n', 'data-i18n-al', 'data-i18n-alt', 'data-i18n-title')
 I18N_ATTR = {'data-i18n-al': 'aria-label', 'data-i18n-alt': 'alt', 'data-i18n-title': 'title'}
+# Jede Sprachseite verweist auf die Anleitung in ihrer Sprache; Englisch liegt
+# direkt unter docs/.
+DOCS_LINK = {'docs/de/': 'docs/', 'docs/ar/': 'docs/'}
+
 ALLOWED = {
     'Language', 'Deutsch', 'English', 'العربية', 'TanenBase', '© 2026 TanenBase', 'Hussein Daj',
     'info@tanen.eu', 'BEEP', 'beelogger', 'b.tree', 'Seeed Studio', 'LinkedIn', 're@di — regional.digital',
@@ -112,7 +117,8 @@ class Page(HTMLParser):
         for k in ('href', 'src'):
             v = a.get(k, '')
             if v and not v.startswith(('http:', 'https:', 'mailto:')):
-                bits.append(f'{k}={v[3:] if v.startswith("../") else v}')
+                v = v[3:] if v.startswith('../') else v
+                bits.append(f'{k}={DOCS_LINK.get(v, v)}')
         line = '  ' * self._depth + ' '.join(bits)
         if self._langbtn:
             # Der Sprachknopf zeigt Flagge und Namen der eigenen Sprache.
