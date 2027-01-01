@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TanenBase documentation</title>
+<meta name="description" content="Step-by-step guides for TanenBase, the open hive scale: build it, connect it, read it.">
+<meta name="theme-color" content="#f0a500">
+<link rel="icon" href="assets/img/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="96x96" href="assets/img/favicon-96x96.png">
+<link rel="canonical" href="https://tanen.eu/docs/">
+<link rel="alternate" hreflang="en" href="https://tanen.eu/docs/">
+<link rel="alternate" hreflang="de" href="https://tanen.eu/docs/de/">
+<link rel="alternate" hreflang="ar" href="https://tanen.eu/docs/ar/">
+<link rel="alternate" hreflang="x-default" href="https://tanen.eu/docs/">
+<link rel="stylesheet" href="assets/css/docs.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="appbar">
+  <div class="wrap">
+    <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"><svg viewBox="2 8 44 52" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"><path d="M 12 18 C 12 12, 36 12, 36 18 C 36 22, 32 24, 32 26 C 38 28, 42 34, 42 42 C 42 52, 34 56, 24 56 C 14 56, 6 52, 6 42 C 6 34, 10 28, 16 26 C 16 24, 12 22, 12 18 Z"/><ellipse cx="24" cy="18" rx="10" ry="3"/><path d="M 14 32 Q 18 38 22 32 Q 26 42 30 32"/></svg></span><span><img src="assets/img/tanenbase-wordmark.svg" alt="TanenBase" width="114" height="17"><small>Docs</small></span></a>
+    <nav class="lang lang-bar" aria-label="Language"><a href="index.html" lang="en" dir="ltr" hreflang="en" aria-current="true"><span aria-hidden="true">EN</span><span class="sr-only">English</span></a><a href="de/index.html" lang="de" dir="ltr" hreflang="de"><span aria-hidden="true">DE</span><span class="sr-only">Deutsch</span></a><a href="ar/index.html" lang="ar" dir="rtl" hreflang="ar">العربية</a></nav><nav class="topnav" aria-label="Main site"><a href="https://tanen.eu/en/">Main site</a><a class="setup" href="https://tanen.eu/setup/">Set up</a></nav>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="docnav"><svg class="ico-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M4 6.5h16M4 12h16M4 17.5h16"/></svg><svg class="ico-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg><span>Menu</span></button>
+  </div>
+</header>
+<nav class="lang lang-row" aria-label="Language"><a href="index.html" lang="en" dir="ltr" hreflang="en" aria-current="true"><span aria-hidden="true">EN</span><span class="sr-only">English</span></a><a href="de/index.html" lang="de" dir="ltr" hreflang="de"><span aria-hidden="true">DE</span><span class="sr-only">Deutsch</span></a><a href="ar/index.html" lang="ar" dir="rtl" hreflang="ar">العربية</a></nav>
+<div class="wrap layout">
+<div class="docnav" id="docnav">
+<form class="search js-only" role="search" onsubmit="return false"><label for="q">Search</label><input id="q" type="search" autocomplete="off" placeholder="for example battery"><p id="qstatus" role="status"></p><ul class="results" id="results"></ul></form>
+<nav aria-label="Documentation"><h2>Start</h2><ul><li><a href="index.html" aria-current="page">Overview</a></li><li><a href="what-you-need.html">What you need</a></li></ul><h2>Build</h2><ul><li><a href="assemble.html">Assemble TanenBase</a></li><li><a href="3d-model.html">3D model and downloads</a></li></ul><h2>Scale</h2><ul><li><a href="steinberg-sbs-pf-150.html">Steinberg SBS-PF-150</a></li><li><a href="own-platform.html">Your own platform</a></li></ul><h2>Set up</h2><ul><li><a href="setup.html">Set up and calibrate</a></li><li><a href="bluetooth-sensors.html">Bluetooth sensors</a></li><li><a href="firmware.html">Install or update firmware</a></li></ul><h2>Connect</h2><ul><li><a href="ttn.html">Register in The Things Network</a></li><li><a href="tanen-webhook.html">Connect to Tanen</a></li><li><a href="beep.html">Connect to BEEP</a></li><li><a href="beelogger.html">Connect to beelogger</a></li></ul><h2>Read</h2><ul><li><a href="tanen-app.html">The Tanen web app</a></li><li><a href="android-app.html">The Tanen Android app</a></li></ul><h2>Help</h2><ul><li><a href="troubleshooting.html">Troubleshooting and care</a></li></ul><ul class="tech"><li><a href="technical.html">For developers: technical documentation</a></li></ul></nav>
+</div>
+<main id="main" tabindex="-1">
+<p class="kicker">TanenBase documentation</p><h1>From scale to readings</h1>
+<p class="lead">These guides show how to put a TanenBase under your hive and see its weight on your phone. One action per step. You do not need to know electronics to set it up. Building it yourself needs some soldering.</p><figure><img src="assets/img/steinberg-hive.jpg" width="750" height="1000" loading="lazy" alt="A blue hive standing on a Steinberg platform scale in an apiary, bees at the entrance"><figcaption>A hive in Wintersdorf on a Steinberg SBS-PF-150, read by TanenBase.</figcaption></figure><h2 id="what-tanenbase-does">What TanenBase does</h2>
+<p>TanenBase is a small box with batteries. It weighs the hive, measures the temperature and sends the readings by radio. It needs no mains power, no Wi-Fi and no SIM card. It uses LoRaWAN, a radio network for small devices, and needs a receiver, called a gateway, within range.</p>
+<h2 id="the-path-step-by-step">The path, step by step</h2><div class="cards"><a class="card" href="what-you-need.html"><span class="num" aria-hidden="true">1</span><h3 id="what-you-need">What you need</h3><p>Parts, tools, and a check that your apiary has radio coverage.</p></a><a class="card" href="assemble.html"><span class="num" aria-hidden="true">2</span><h3 id="assemble-tanenbase">Assemble TanenBase</h3><p>Solder the board, fit the modules, close the box. If you already have a finished unit, skip this.</p></a><a class="card" href="steinberg-sbs-pf-150.html"><span class="num" aria-hidden="true">3</span><h3 id="connect-the-scale">Connect the scale</h3><p>The main guide: turn a Steinberg SBS-PF-150 into a hive scale.</p></a><a class="card" href="ttn.html"><span class="num" aria-hidden="true">4</span><h3 id="register-the-device">Register the device</h3><p>Add TanenBase to The Things Network, the free radio network.</p></a><a class="card" href="setup.html"><span class="num" aria-hidden="true">5</span><h3 id="set-up-and-calibrate">Set up and calibrate</h3><p>Set to zero, put on a known weight, done. In the browser of an Android phone or a laptop.</p></a><a class="card" href="tanen-webhook.html"><span class="num" aria-hidden="true">6</span><h3 id="see-the-readings">See the readings</h3><p>Pass the readings on to Tanen, BEEP or beelogger.</p></a></div><h2 id="which-scale-do-you-have">Which scale do you have?</h2><div class="cards"><a class="card" href="steinberg-sbs-pf-150.html"><img class="photo" src="assets/img/steinberg-scale.jpg" width="1200" height="900" loading="lazy" alt="Steinberg platform scale under a hive, with the TanenBase box beside it"><h3 id="a-steinberg-sbs-pf-150">A Steinberg SBS-PF-150</h3><p>A finished platform scale for 150 kg, 40 × 50 cm. You cut one cable and connect four wires.</p></a><a class="card" href="own-platform.html"><img class="photo" src="assets/img/platform-side.jpg" width="1600" height="738" loading="lazy" alt="Self-built scale seen from the side: two plates with a load cell between them"><h3 id="a-platform-you-build">A platform you build</h3><p>Two stiff plates and one load cell in the middle.</p></a></div><h2 id="where-do-you-want-to-see-the-readings">Where do you want to see the readings?</h2><div class="tablewrap" tabindex="0" role="group" aria-label="Table: Platform"><table class="stack"><thead><tr><th scope="col">Platform</th><th scope="col">What it is</th><th scope="col">Guide</th></tr></thead><tbody><tr><td data-l="Platform">Tanen</td><td data-l="What it is">Web app with charts, inspections and alerts. Also in Arabic. A fork of BEEP.</td><td data-l="Guide"><a href="tanen-webhook.html">Connect to Tanen</a></td></tr><tr><td data-l="Platform">BEEP</td><td data-l="What it is">The open platform from the Netherlands, with charts and a digital hive book.</td><td data-l="Guide"><a href="beep.html">Connect to BEEP</a></td></tr><tr><td data-l="Platform">beelogger</td><td data-l="What it is">Open German-language hive scale project with a community server.</td><td data-l="Guide"><a href="beelogger.html">Connect to beelogger</a></td></tr></tbody></table></div><p>You do not have to choose. The same radio message can go to all three.</p><p>b.tree is a further option. It takes the same data (JSON) as Tanen and BEEP.</p>
+<h2 id="something-does-not-work">Something does not work</h2><p>Go to <a href="troubleshooting.html">Troubleshooting and care</a>. Or write to <a href="mailto:info@tanen.eu">info@tanen.eu</a>.</p>
+<nav class="pager" aria-label="Previous and next page"><a class="next" rel="next" href="what-you-need.html"><span>Next</span>What you need</a></nav>
+</main>
+</div>
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div><h2>TanenBase</h2><p>Peace of mind for your hive. Open-source hive scale for weight and temperature.</p></div>
+      <div><h2>More</h2><ul><li><a href="https://tanen.eu/en/">Main site</a></li><li><a href="https://tanen.eu/setup/">Set up TanenBase</a></li><li><a href="technical.html">Technical documentation</a></li></ul></div>
+      <div><h2>Contact</h2><ul><li><a href="mailto:info@tanen.eu">info@tanen.eu</a></li><li><a href="https://wa.me/message/XIM36YFLUUZTF1" rel="noopener">WhatsApp</a></li><li><a href="https://github.com/hmd83/tanen" rel="noopener">Project on GitHub</a></li></ul></div>
+    </div>
+    <div class="foot-bar"><span>Apache License 2.0 — use it, change it, pass it on, commercially as well.</span><span><a href="https://tanen.eu/impressum.html">Legal notice</a> <a href="https://tanen.eu/datenschutz.html">Privacy</a></span><span>© 2026 TanenBase by Hussein Daj</span></div>
+  </div>
+</footer>
+<script src="assets/js/search-index.js"></script>
+<script src="assets/js/docs.js"></script>
+</body>
+</html>

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Connect to beelogger · TanenBase documentation</title>
+<meta name="description" content="Send the readings from The Things Network to the beelogger community server.">
+<meta name="theme-color" content="#f0a500">
+<link rel="icon" href="assets/img/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="96x96" href="assets/img/favicon-96x96.png">
+<link rel="canonical" href="https://tanen.eu/docs/beelogger.html">
+<link rel="alternate" hreflang="en" href="https://tanen.eu/docs/beelogger.html">
+<link rel="alternate" hreflang="de" href="https://tanen.eu/docs/de/beelogger.html">
+<link rel="alternate" hreflang="ar" href="https://tanen.eu/docs/ar/beelogger.html">
+<link rel="alternate" hreflang="x-default" href="https://tanen.eu/docs/beelogger.html">
+<link rel="stylesheet" href="assets/css/docs.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="appbar">
+  <div class="wrap">
+    <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"><svg viewBox="2 8 44 52" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"><path d="M 12 18 C 12 12, 36 12, 36 18 C 36 22, 32 24, 32 26 C 38 28, 42 34, 42 42 C 42 52, 34 56, 24 56 C 14 56, 6 52, 6 42 C 6 34, 10 28, 16 26 C 16 24, 12 22, 12 18 Z"/><ellipse cx="24" cy="18" rx="10" ry="3"/><path d="M 14 32 Q 18 38 22 32 Q 26 42 30 32"/></svg></span><span><img src="assets/img/tanenbase-wordmark.svg" alt="TanenBase" width="114" height="17"><small>Docs</small></span></a>
+    <nav class="lang lang-bar" aria-label="Language"><a href="beelogger.html" lang="en" dir="ltr" hreflang="en" aria-current="true"><span aria-hidden="true">EN</span><span class="sr-only">English</span></a><a href="de/beelogger.html" lang="de" dir="ltr" hreflang="de"><span aria-hidden="true">DE</span><span class="sr-only">Deutsch</span></a><a href="ar/beelogger.html" lang="ar" dir="rtl" hreflang="ar">العربية</a></nav><nav class="topnav" aria-label="Main site"><a href="https://tanen.eu/en/">Main site</a><a class="setup" href="https://tanen.eu/setup/">Set up</a></nav>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="docnav"><svg class="ico-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M4 6.5h16M4 12h16M4 17.5h16"/></svg><svg class="ico-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg><span>Menu</span></button>
+  </div>
+</header>
+<nav class="lang lang-row" aria-label="Language"><a href="beelogger.html" lang="en" dir="ltr" hreflang="en" aria-current="true"><span aria-hidden="true">EN</span><span class="sr-only">English</span></a><a href="de/beelogger.html" lang="de" dir="ltr" hreflang="de"><span aria-hidden="true">DE</span><span class="sr-only">Deutsch</span></a><a href="ar/beelogger.html" lang="ar" dir="rtl" hreflang="ar">العربية</a></nav>
+<div class="wrap layout">
+<div class="docnav" id="docnav">
+<form class="search js-only" role="search" onsubmit="return false"><label for="q">Search</label><input id="q" type="search" autocomplete="off" placeholder="for example battery"><p id="qstatus" role="status"></p><ul class="results" id="results"></ul></form>
+<nav aria-label="Documentation"><h2>Start</h2><ul><li><a href="index.html">Overview</a></li><li><a href="what-you-need.html">What you need</a></li></ul><h2>Build</h2><ul><li><a href="assemble.html">Assemble TanenBase</a></li><li><a href="3d-model.html">3D model and downloads</a></li></ul><h2>Scale</h2><ul><li><a href="steinberg-sbs-pf-150.html">Steinberg SBS-PF-150</a></li><li><a href="own-platform.html">Your own platform</a></li></ul><h2>Set up</h2><ul><li><a href="setup.html">Set up and calibrate</a></li><li><a href="bluetooth-sensors.html">Bluetooth sensors</a></li><li><a href="firmware.html">Install or update firmware</a></li></ul><h2>Connect</h2><ul><li><a href="ttn.html">Register in The Things Network</a></li><li><a href="tanen-webhook.html">Connect to Tanen</a></li><li><a href="beep.html">Connect to BEEP</a></li><li><a href="beelogger.html" aria-current="page">Connect to beelogger</a></li></ul><h2>Read</h2><ul><li><a href="tanen-app.html">The Tanen web app</a></li><li><a href="android-app.html">The Tanen Android app</a></li></ul><h2>Help</h2><ul><li><a href="troubleshooting.html">Troubleshooting and care</a></li></ul><ul class="tech"><li><a href="technical.html">For developers: technical documentation</a></li></ul></nav>
+</div>
+<main id="main" tabindex="-1">
+<h1>Connect to beelogger</h1><p class="lead">beelogger is an open German-language project about hive scales. Its community server takes the readings of TanenBase and draws charts.</p><p>First: your device must be <a href="ttn.html">registered in TTN</a>, with the payload formatter.</p><h2 id="account">Part 1: Prepare beelogger</h2><ol class="steps"><li><h3 id="get-access">Get access</h3><p>You need an account on the community server. How to get one is on <a href="https://beelogger.de/">beelogger.de</a> (in German). Keep your user name and your password at hand.</p></li><li><h3 id="name-the-devices-in-ttn">Name the devices in TTN</h3><p>The device IDs in TTN must be the same as the stations on the server: <code>beelogger1</code>, <code>beelogger2</code> and so on. A device ID cannot be changed. If yours is different, register the device again under the new ID.</p></li></ol><h2 id="webhook">Part 2: Create the webhook in TTN</h2><ol class="steps go" style="--from:2"><li><h3 id="add-a-webhook">Add a webhook</h3><p>A webhook passes every new message on to a web address. In your TTN application, open <span class="ui">Webhooks</span> in the menu <span class="ui">Integrations</span>. Click <span class="ui">Add webhook</span>, then choose <span class="ui">Custom webhook</span>.</p></li><li><h3 id="fill-in-the-form">Fill in the form</h3><ul><li><span class="ui">Webhook ID</span>: <code>beelogger</code></li><li><span class="ui">Webhook format</span>: JSON</li><li><span class="ui">Base URL</span>:</li></ul><pre tabindex="0"><code>https://community.beelogger.de/&lt;username&gt;/{/devID}/beelogger_log.php?Passwort=&lt;password&gt;&amp;LORA=1</code></pre></li><li><h3 id="choose-the-messages">Choose the messages</h3><p>Under <span class="ui">Enabled event types</span>, tick only <span class="ui">Uplink message</span>. Leave the path beside it empty.</p></li><li><h3 id="save">Save</h3><p>Click <span class="ui">Add webhook</span>.</p></li></ol><div class="tablewrap" tabindex="0" role="group" aria-label="Table: In the address"><table class="stack"><thead><tr><th scope="col">In the address</th><th scope="col">What to do</th></tr></thead><tbody><tr><td data-l="In the address"><code>&lt;username&gt;</code></td><td data-l="What to do">Replace it with your beelogger user name.</td></tr><tr><td data-l="In the address"><code>{/devID}</code></td><td data-l="What to do">Leave it exactly like this. TTN puts in the device ID.</td></tr><tr><td data-l="In the address"><code>&lt;password&gt;</code></td><td data-l="What to do">Replace it with your password for the server.</td></tr><tr><td data-l="In the address"><code>LORA=1</code></td><td data-l="What to do">Leave it. It tells the server that the reading came by LoRaWAN.</td></tr></tbody></table></div><div class="note ok"><strong class="t">One webhook for all scales</strong><p>The password is the same for all your stations, and TTN fills in the device ID. So one webhook serves the whole application.</p></div><div class="note warn"><strong class="t">The address contains your password</strong><p>Do not show it in screenshots or forum posts.</p></div><h2 id="names">The names on beelogger</h2><div class="tablewrap" tabindex="0" role="group" aria-label="Table: Name"><table class="stack"><thead><tr><th scope="col">Name</th><th scope="col">Meaning</th></tr></thead><tbody><tr><td data-l="Name">Gewicht</td><td data-l="Meaning">Weight in kg</td></tr><tr><td data-l="Name">TempOut</td><td data-l="Meaning">Temperature in °C</td></tr><tr><td data-l="Name">VBatt</td><td data-l="Meaning">Battery voltage in V</td></tr></tbody></table></div>
+<nav class="pager" aria-label="Previous and next page"><a class="prev" rel="prev" href="beep.html"><span>Previous</span>Connect to BEEP</a><a class="next" rel="next" href="tanen-app.html"><span>Next</span>The Tanen web app</a></nav>
+</main>
+</div>
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div><h2>TanenBase</h2><p>Peace of mind for your hive. Open-source hive scale for weight and temperature.</p></div>
+      <div><h2>More</h2><ul><li><a href="https://tanen.eu/en/">Main site</a></li><li><a href="https://tanen.eu/setup/">Set up TanenBase</a></li><li><a href="technical.html">Technical documentation</a></li></ul></div>
+      <div><h2>Contact</h2><ul><li><a href="mailto:info@tanen.eu">info@tanen.eu</a></li><li><a href="https://wa.me/message/XIM36YFLUUZTF1" rel="noopener">WhatsApp</a></li><li><a href="https://github.com/hmd83/tanen" rel="noopener">Project on GitHub</a></li></ul></div>
+    </div>
+    <div class="foot-bar"><span>Apache License 2.0 — use it, change it, pass it on, commercially as well.</span><span><a href="https://tanen.eu/impressum.html">Legal notice</a> <a href="https://tanen.eu/datenschutz.html">Privacy</a></span><span>© 2026 TanenBase by Hussein Daj</span></div>
+  </div>
+</footer>
+<script src="assets/js/search-index.js"></script>
+<script src="assets/js/docs.js"></script>
+</body>
+</html>

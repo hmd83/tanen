@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>الربط مع Tanen · توثيق TanenBase</title>
+<meta name="description" content="أرسل القراءات من The Things Network إلى تطبيق الويب Tanen.">
+<meta name="theme-color" content="#f0a500">
+<link rel="icon" href="../assets/img/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="96x96" href="../assets/img/favicon-96x96.png">
+<link rel="canonical" href="https://tanen.eu/docs/ar/tanen-webhook.html">
+<link rel="alternate" hreflang="en" href="https://tanen.eu/docs/tanen-webhook.html">
+<link rel="alternate" hreflang="de" href="https://tanen.eu/docs/de/tanen-webhook.html">
+<link rel="alternate" hreflang="ar" href="https://tanen.eu/docs/ar/tanen-webhook.html">
+<link rel="alternate" hreflang="x-default" href="https://tanen.eu/docs/tanen-webhook.html">
+<link rel="stylesheet" href="../assets/css/docs.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="skip" href="#main">انتقل إلى المحتوى</a>
+<header class="appbar">
+  <div class="wrap">
+    <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"><svg viewBox="2 8 44 52" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"><path d="M 12 18 C 12 12, 36 12, 36 18 C 36 22, 32 24, 32 26 C 38 28, 42 34, 42 42 C 42 52, 34 56, 24 56 C 14 56, 6 52, 6 42 C 6 34, 10 28, 16 26 C 16 24, 12 22, 12 18 Z"/><ellipse cx="24" cy="18" rx="10" ry="3"/><path d="M 14 32 Q 18 38 22 32 Q 26 42 30 32"/></svg></span><span><img src="../assets/img/tanenbase-wordmark.svg" alt="⁦TanenBase⁩" width="114" height="17"><small>الدليل</small></span></a>
+    <nav class="lang lang-bar" aria-label="اللغة"><a href="../tanen-webhook.html" lang="en" dir="ltr" hreflang="en"><span aria-hidden="true">EN</span><span class="sr-only">English</span></a><a href="../de/tanen-webhook.html" lang="de" dir="ltr" hreflang="de"><span aria-hidden="true">DE</span><span class="sr-only">Deutsch</span></a><a href="tanen-webhook.html" lang="ar" dir="rtl" hreflang="ar" aria-current="true">العربية</a></nav><nav class="topnav" aria-label="الموقع الرئيسي"><a href="https://tanen.eu/ar/">الموقع الرئيسي</a><a class="setup" href="https://tanen.eu/setup/">الإعداد</a></nav>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="docnav"><svg class="ico-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M4 6.5h16M4 12h16M4 17.5h16"/></svg><svg class="ico-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg><span>القائمة</span></button>
+  </div>
+</header>
+<nav class="lang lang-row" aria-label="اللغة"><a href="../tanen-webhook.html" lang="en" dir="ltr" hreflang="en"><span aria-hidden="true">EN</span><span class="sr-only">English</span></a><a href="../de/tanen-webhook.html" lang="de" dir="ltr" hreflang="de"><span aria-hidden="true">DE</span><span class="sr-only">Deutsch</span></a><a href="tanen-webhook.html" lang="ar" dir="rtl" hreflang="ar" aria-current="true">العربية</a></nav>
+<div class="wrap layout">
+<div class="docnav" id="docnav">
+<form class="search js-only" role="search" onsubmit="return false"><label for="q">بحث</label><input id="q" type="search" autocomplete="off" placeholder="مثال: بطارية"><p id="qstatus" role="status"></p><ul class="results" id="results"></ul></form>
+<nav aria-label="التوثيق"><h2>البداية</h2><ul><li><a href="index.html">نظرة عامة</a></li><li><a href="what-you-need.html">ما تحتاج إليه</a></li></ul><h2>التركيب</h2><ul><li><a href="assemble.html"><bdi dir="rtl">تجميع <bdi dir="ltr">TanenBase</bdi></bdi></a></li><li><a href="3d-model.html">النموذج ثلاثي الأبعاد والتنزيلات</a></li></ul><h2>الميزان</h2><ul><li><a href="steinberg-sbs-pf-150.html"><bdi dir="ltr" class="nb">Steinberg SBS-PF-150</bdi></a></li><li><a href="own-platform.html">منصّتك الخاصة</a></li></ul><h2>الإعداد</h2><ul><li><a href="setup.html">الإعداد والمعايرة</a></li><li><a href="bluetooth-sensors.html">حساسات البلوتوث</a></li><li><a href="firmware.html">تثبيت البرنامج الثابت أو تحديثه</a></li></ul><h2>الربط</h2><ul><li><a href="ttn.html"><bdi dir="rtl">التسجيل في <bdi dir="ltr" class="nb">The Things Network</bdi></bdi></a></li><li><a href="tanen-webhook.html" aria-current="page"><bdi dir="rtl">الربط مع <bdi dir="ltr">Tanen</bdi></bdi></a></li><li><a href="beep.html"><bdi dir="rtl">الربط مع <bdi dir="ltr">BEEP</bdi></bdi></a></li><li><a href="beelogger.html"><bdi dir="rtl">الربط مع <bdi dir="ltr">beelogger</bdi></bdi></a></li></ul><h2>القراءة</h2><ul><li><a href="tanen-app.html"><bdi dir="rtl">تطبيق الويب <bdi dir="ltr">Tanen</bdi></bdi></a></li><li><a href="android-app.html"><bdi dir="rtl">تطبيق <bdi dir="ltr">Tanen</bdi> لأندرويد</bdi></a></li></ul><h2>المساعدة</h2><ul><li><a href="troubleshooting.html">حل المشكلات والعناية</a></li></ul><ul class="tech"><li><a href="technical.html">للمطوّرين: التوثيق التقني</a></li></ul></nav>
+</div>
+<main id="main" tabindex="-1">
+<h1>الربط مع <bdi dir="ltr">Tanen</bdi></h1><p class="lead"><bdi dir="ltr">Tanen</bdi> هو تطبيق الويب على <a href="https://app.tanen.eu/"><bdi dir="ltr">app.tanen.eu</bdi></a>. يعرض الوزن والحرارة في رسوم بيانية، ويحفظ فحوصاتك، ويرسل التنبيهات. وهو متوفر بالعربية أيضًا، من اليمين إلى اليسار.</p><p>أولًا: يجب أن يكون جهازك <a href="ttn.html">مسجّلًا في <bdi dir="ltr">TTN</bdi></a>، مع منسّق البيانات.</p><h2 id="add">الجزء 1: أضف الجهاز في <bdi dir="ltr">Tanen</bdi></h2><ol class="steps"><li><h3 id="sign-in">سجّل الدخول</h3><p>افتح <a href="https://app.tanen.eu/"><bdi dir="ltr">app.tanen.eu</bdi></a>. ليس لديك حساب بعد: <a href="tanen-app.html#account">سجل كمستخدم جديد</a>. تحتاج أيضًا إلى منحل فيه خلية.</p></li><li><h3 id="add-the-device">أضف الجهاز</h3><p>افتح القائمة، ثم <span class="ui">أجهزة</span>. اضغط <span class="ui">إضافة جهاز خاص</span>.</p></li><li><h3 id="enter-the-deveui"><bdi dir="rtl">أدخل <bdi dir="ltr">DevEUI</bdi></bdi></h3><p>في الحقل <span class="ui">المعرّف الفريد للجهاز</span> قيمة عشوائية من البداية. ضع مكانها <strong><bdi dir="ltr">DevEUI</bdi></strong> الخاص بجهاز <bdi dir="ltr">TanenBase</bdi>، من دون مسافات.</p></li><li><h3 id="choose-the-hive-and-save">اختر الخلية واحفظ</h3><p>أعطِ الجهاز اسمًا. اختر الخلية التي يقف تحتها. اضغط <span class="ui">حفظ</span>.</p></li></ol><h2 id="webhook">الجزء 2: أنشئ <bdi dir="ltr">Webhook</bdi> في <bdi dir="ltr">TTN</bdi></h2><ol class="steps go" style="--from:4"><li><h3 id="add-a-webhook"><bdi dir="rtl">أضف <bdi dir="ltr">Webhook</bdi></bdi></h3><p>يمرّر <bdi dir="ltr">Webhook</bdi> كل رسالة جديدة إلى عنوان على الويب. في تطبيقك على <bdi dir="ltr">TTN</bdi> افتح <span class="ui"><bdi dir="ltr">Webhooks</bdi></span> في القائمة <span class="ui"><bdi dir="ltr">Integrations</bdi></span>. اضغط <span class="ui"><bdi dir="ltr" class="nb">Add webhook</bdi></span>، ثم اختر <span class="ui"><bdi dir="ltr" class="nb">Custom webhook</bdi></span>.</p></li><li><h3 id="fill-in-the-form">املأ النموذج</h3><ul><li><span class="ui"><bdi dir="ltr" class="nb">Webhook ID</bdi></span>: <code>tanen</code></li><li><span class="ui"><bdi dir="ltr" class="nb">Webhook format</bdi></span>: <bdi dir="ltr">JSON</bdi></li><li><span class="ui"><bdi dir="ltr" class="nb">Base URL</bdi></span>:</li></ul><pre tabindex="0"><code>https://api.tanen.eu/api/lora_sensors</code></pre></li><li><h3 id="choose-the-messages">اختر الرسائل</h3><p>تحت <span class="ui"><bdi dir="ltr" class="nb">Enabled event types</bdi></span> ضع علامة عند <span class="ui"><bdi dir="ltr" class="nb">Uplink message</bdi></span> فقط. اترك المسار بجانبها فارغًا.</p></li><li><h3 id="save">احفظ</h3><p>اضغط <span class="ui"><bdi dir="ltr" class="nb">Add webhook</bdi></span>.</p></li></ol><div class="note ok"><strong class="t"><bdi dir="ltr">Webhook</bdi> واحد لكل موازينك</strong><p>يتعرّف <bdi dir="ltr">Tanen</bdi> على كل جهاز من <bdi dir="ltr">DevEUI</bdi> الموجود في الرسالة. لا تكتب أي مفتاح في العنوان.</p></div><h2 id="check">تحقق</h2><p>أرسل <a href="setup.html#radio-test">اختبارًا لاسلكيًا</a>. ثم افتح تبويب <span class="ui">البيانات</span> في <bdi dir="ltr">Tanen</bdi>. من دون اختبار تأتي أول قراءة مع الرسالة العادية التالية، بعد مدة تصل إلى 4 ساعات.</p><div class="note tip"><strong class="t">لا توجد بيانات؟</strong><p>قارن <bdi dir="ltr">DevEUI</bdi> في <bdi dir="ltr">Tanen</bdi> وفي <bdi dir="ltr">TTN</bdi> خانةً خانة. وفي <bdi dir="ltr">TTN</bdi> انظر إلى <bdi dir="ltr">Webhook</bdi>: يبيّن إن كان آخر تسليم قد نجح.</p></div>
+<nav class="pager" aria-label="الصفحة السابقة والتالية"><a class="prev" rel="prev" href="ttn.html"><span>السابق</span>التسجيل في <bdi dir="ltr" class="nb">The Things Network</bdi></a><a class="next" rel="next" href="beep.html"><span>التالي</span>الربط مع <bdi dir="ltr">BEEP</bdi></a></nav>
+</main>
+</div>
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div><h2><bdi dir="ltr">TanenBase</bdi></h2><p>خلية النحل تطمئنك عنها. ميزان خلايا مفتوح المصدر للوزن والحرارة.</p></div>
+      <div><h2>المزيد</h2><ul><li><a href="https://tanen.eu/ar/">الموقع الرئيسي</a></li><li><a href="https://tanen.eu/setup/"><bdi dir="rtl">إعداد <bdi dir="ltr">TanenBase</bdi></bdi></a></li><li><a href="technical.html">التوثيق التقني</a></li></ul></div>
+      <div><h2>اتصل بنا</h2><ul><li><a href="mailto:info@tanen.eu"><bdi dir="ltr">info@tanen.eu</bdi></a></li><li><a href="https://wa.me/message/XIM36YFLUUZTF1" rel="noopener"><bdi dir="ltr">WhatsApp</bdi></a></li><li><a href="https://github.com/hmd83/tanen" rel="noopener"><bdi dir="rtl">المشروع على <bdi dir="ltr">GitHub</bdi></bdi></a></li></ul></div>
+    </div>
+    <div class="foot-bar"><span><bdi dir="rtl">رخصة <bdi dir="ltr" class="nb">Apache 2.0</bdi> — استعمله وعدّله وانشره، تجاريًا أيضًا.</bdi></span><span><a href="https://tanen.eu/impressum.html">البيانات القانونية</a> <a href="https://tanen.eu/datenschutz.html">الخصوصية</a></span><span><bdi dir="rtl">© <bdi dir="ltr" class="nb">2026 TanenBase</bdi> من <bdi dir="ltr" class="nb">Hussein Daj</bdi></bdi></span></div>
+  </div>
+</footer>
+<script src="../assets/js/search-index-ar.js"></script>
+<script src="../assets/js/docs.js"></script>
+</body>
+</html>

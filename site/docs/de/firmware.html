@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="de" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Firmware aufspielen oder aktualisieren · TanenBase Dokumentation</title>
+<meta name="description" content="Die TanenBase-Firmware vom Browser aus per USB-C auf das Gerät aufspielen.">
+<meta name="theme-color" content="#f0a500">
+<link rel="icon" href="../assets/img/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="96x96" href="../assets/img/favicon-96x96.png">
+<link rel="canonical" href="https://tanen.eu/docs/de/firmware.html">
+<link rel="alternate" hreflang="en" href="https://tanen.eu/docs/firmware.html">
+<link rel="alternate" hreflang="de" href="https://tanen.eu/docs/de/firmware.html">
+<link rel="alternate" hreflang="ar" href="https://tanen.eu/docs/ar/firmware.html">
+<link rel="alternate" hreflang="x-default" href="https://tanen.eu/docs/firmware.html">
+<link rel="stylesheet" href="../assets/css/docs.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="skip" href="#main">Zum Inhalt springen</a>
+<header class="appbar">
+  <div class="wrap">
+    <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"><svg viewBox="2 8 44 52" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"><path d="M 12 18 C 12 12, 36 12, 36 18 C 36 22, 32 24, 32 26 C 38 28, 42 34, 42 42 C 42 52, 34 56, 24 56 C 14 56, 6 52, 6 42 C 6 34, 10 28, 16 26 C 16 24, 12 22, 12 18 Z"/><ellipse cx="24" cy="18" rx="10" ry="3"/><path d="M 14 32 Q 18 38 22 32 Q 26 42 30 32"/></svg></span><span><img src="../assets/img/tanenbase-wordmark.svg" alt="TanenBase" width="114" height="17"><small>Anleitung</small></span></a>
+    <nav class="lang lang-bar" aria-label="Sprache"><a href="../firmware.html" lang="en" dir="ltr" hreflang="en"><span aria-hidden="true">EN</span><span class="sr-only">English</span></a><a href="firmware.html" lang="de" dir="ltr" hreflang="de" aria-current="true"><span aria-hidden="true">DE</span><span class="sr-only">Deutsch</span></a><a href="../ar/firmware.html" lang="ar" dir="rtl" hreflang="ar">العربية</a></nav><nav class="topnav" aria-label="Hauptseite"><a href="https://tanen.eu/">Hauptseite</a><a class="setup" href="https://tanen.eu/setup/">Einrichten</a></nav>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="docnav"><svg class="ico-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M4 6.5h16M4 12h16M4 17.5h16"/></svg><svg class="ico-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg><span>Menü</span></button>
+  </div>
+</header>
+<nav class="lang lang-row" aria-label="Sprache"><a href="../firmware.html" lang="en" dir="ltr" hreflang="en"><span aria-hidden="true">EN</span><span class="sr-only">English</span></a><a href="firmware.html" lang="de" dir="ltr" hreflang="de" aria-current="true"><span aria-hidden="true">DE</span><span class="sr-only">Deutsch</span></a><a href="../ar/firmware.html" lang="ar" dir="rtl" hreflang="ar">العربية</a></nav>
+<div class="wrap layout">
+<div class="docnav" id="docnav">
+<form class="search js-only" role="search" onsubmit="return false"><label for="q">Suche</label><input id="q" type="search" autocomplete="off" placeholder="zum Beispiel Batterie"><p id="qstatus" role="status"></p><ul class="results" id="results"></ul></form>
+<nav aria-label="Dokumentation"><h2>Start</h2><ul><li><a href="index.html">Überblick</a></li><li><a href="what-you-need.html">Was Sie brauchen</a></li></ul><h2>Bauen</h2><ul><li><a href="assemble.html">TanenBase zusammenbauen</a></li><li><a href="3d-model.html">3D-Modell und Downloads</a></li></ul><h2>Waage</h2><ul><li><a href="steinberg-sbs-pf-150.html">Steinberg SBS-PF-150</a></li><li><a href="own-platform.html">Eigene Plattform</a></li></ul><h2>Einrichten</h2><ul><li><a href="setup.html">Einrichten und kalibrieren</a></li><li><a href="bluetooth-sensors.html">Bluetooth-Sensoren</a></li><li><a href="firmware.html" aria-current="page">Firmware aufspielen oder aktualisieren</a></li></ul><h2>Verbinden</h2><ul><li><a href="ttn.html">In The Things Network anmelden</a></li><li><a href="tanen-webhook.html">Mit Tanen verbinden</a></li><li><a href="beep.html">Mit BEEP verbinden</a></li><li><a href="beelogger.html">Mit beelogger verbinden</a></li></ul><h2>Ablesen</h2><ul><li><a href="tanen-app.html">Die Tanen-Web-App</a></li><li><a href="android-app.html">Die Tanen-App für Android</a></li></ul><h2>Hilfe</h2><ul><li><a href="troubleshooting.html">Fehler beheben und Pflege</a></li></ul><ul class="tech"><li><a href="technical.html">Für Entwickler: technische Dokumentation</a></li></ul></nav>
+</div>
+<main id="main" tabindex="-1">
+<h1>Firmware aufspielen oder aktuali&shy;sieren</h1><p class="lead">Firmware ist das Programm in TanenBase. Sie spielen sie vom Browser aus mit einem USB-C-Kabel auf. Bei einer Aktualisierung bleiben Ihre Einstellungen erhalten.</p><div class="note warn"><strong class="t">Nehmen Sie zuerst die Batterien heraus</strong><p>Schließen Sie niemals USB an, solange die Batterien eingelegt sind. Öffnen Sie den Deckel und nehmen Sie alle drei Zellen heraus.</p></div><nav class="toc" aria-labelledby="toc-h"><h2 id="toc-h">Auf dieser Seite</h2><ul><li><a href="#need">Was Sie brauchen</a></li><li><a href="#install">Aufspielen</a></li><li><a href="#locked">„Der Chip ist gesperrt“</a></li><li><a href="#no-usb">„Dieser Browser kann kein WebUSB“</a></li><li><a href="#file">Eine Datei aufspielen</a></li></ul></nav><h2 id="need">Was Sie brauchen</h2><ul><li>einen Computer mit Chrome oder Edge oder ein Android-Handy mit Chrome. Unser Clip zeigt ein Handy.</li><li>ein USB-C-Kabel, das Daten überträgt. Manche Kabel laden nur.</li></ul>
+<h2 id="install">Aufspielen</h2><ol class="steps"><li><h3 id="connect">Verbinden</h3><p>Schließen Sie TanenBase mit dem USB-C-Kabel an.</p></li><li><h3 id="open-the-page">Die Seite öffnen</h3><p>Öffnen Sie <a href="https://tanen.eu/setup/">tanen.eu/setup</a> und tippen Sie auf <span class="ui">Firmware aktualisieren</span>.</p></li><li><h3 id="choose-the-version">Die Version wählen</h3><p>Lassen Sie die neueste Version stehen. Sie ist mit <span class="ui">neueste</span> markiert.</p><figure class="phone"><img src="../assets/img/de/setup-flash.jpg" width="540" height="1169" loading="lazy" alt="Seite Firmware aufspielen mit Version v1.0.1 und dem Knopf Aufspielen"></figure></li><li><h3 id="tap-install">Auf Aufspielen tippen</h3><p>Der Browser zeigt eine Liste. Wählen Sie den XIAO und bestätigen Sie.</p></li><li><h3 id="wait">Warten</h3><p>Zuerst wird geschrieben, dann geprüft. Ziehen Sie das Kabel nicht ab. Am Ende meldet die Seite <span class="ui">Fertig. TanenBase startet neu.</span></p><figure class="phone"><video controls muted playsinline preload="none" width="480" height="884" poster="../assets/img/clip-install-firmware.jpg" aria-label="Clip: Firmware wird mit einem Android-Handy aufgespielt"><source src="../assets/video/install-firmware.mp4" type="video/mp4"><a href="../assets/video/install-firmware.mp4">Clip: Firmware wird mit einem Android-Handy aufgespielt</a></video><figcaption>Etwa 14 Sekunden, ohne Ton, etwa 6-mal schneller als in Wirklichkeit.</figcaption></figure></li><li><h3 id="unplug-then-fit-the-batteries">Kabel abziehen, dann die Batterien einlegen</h3><p>Zuerst das Kabel ab, dann die Batterien hinein.</p></li></ol><h2 id="locked">„Der Chip ist gesperrt“</h2><p>Das kann bei einem neuen XIAO erscheinen oder bei einem mit anderer Firmware. Das Entsperren <strong>löscht alles</strong>, auch die Einstellungen.</p><ul><li>Bei einem neuen Gerät ist das in Ordnung. Setzen Sie den Haken bei <span class="ui">Ja, alles löschen. Danach neu einrichten.</span> und tippen Sie auf <span class="ui">Löschen und aufspielen</span>.</li><li>Bei einem Gerät in Betrieb müssen Sie die Funk-Zugangsdaten danach neu eintragen und neu kalibrieren.</li></ul>
+<h2 id="no-usb">„Dieser Browser kann kein WebUSB“</h2><p>Benutzen Sie Chrome oder Edge. Safari, Firefox und alle Browser auf iPhone und iPad können es nicht.</p>
+<h2 id="file">Eine Datei aufspielen</h2><p>Alle Versionen liegen auf <a href="https://github.com/hmd83/tanen/releases">GitHub</a>. Laden Sie die <code>.hex</code>-Datei herunter und wählen Sie unter Version <span class="ui">Eigene Datei …</span>.</p>
+<nav class="pager" aria-label="Vorige und nächste Seite"><a class="prev" rel="prev" href="bluetooth-sensors.html"><span>Zurück</span>Bluetooth-Sensoren</a><a class="next" rel="next" href="ttn.html"><span>Weiter</span>In The Things Network anmelden</a></nav>
+</main>
+</div>
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div><h2>TanenBase</h2><p>Ihr Bienenvolk gibt Ihnen Entwarnung. Offene Stockwaage für Gewicht und Temperatur.</p></div>
+      <div><h2>Mehr</h2><ul><li><a href="https://tanen.eu/">Hauptseite</a></li><li><a href="https://tanen.eu/setup/">TanenBase einrichten</a></li><li><a href="technical.html">Technische Dokumentation</a></li></ul></div>
+      <div><h2>Kontakt</h2><ul><li><a href="mailto:info@tanen.eu">info@tanen.eu</a></li><li><a href="https://wa.me/message/XIM36YFLUUZTF1" rel="noopener">WhatsApp</a></li><li><a href="https://github.com/hmd83/tanen" rel="noopener">Projekt auf GitHub</a></li></ul></div>
+    </div>
+    <div class="foot-bar"><span>Apache-Lizenz 2.0 — nutzen, ändern, weitergeben, auch gewerblich.</span><span><a href="https://tanen.eu/impressum.html">Impressum</a> <a href="https://tanen.eu/datenschutz.html">Datenschutz</a></span><span>© 2026 TanenBase von Hussein Daj</span></div>
+  </div>
+</footer>
+<script src="../assets/js/search-index-de.js"></script>
+<script src="../assets/js/docs.js"></script>
+</body>
+</html>
