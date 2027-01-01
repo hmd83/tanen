@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bluetooth sensors · TanenBase documentation</title>
+<meta name="description" content="Add up to three SwitchBot sensors for temperature and humidity inside and outside the hive.">
+<meta name="theme-color" content="#f0a500">
+<link rel="icon" href="assets/img/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="96x96" href="assets/img/favicon-96x96.png">
+<link rel="canonical" href="https://tanen.eu/docs/bluetooth-sensors.html">
+<link rel="alternate" hreflang="en" href="https://tanen.eu/docs/bluetooth-sensors.html">
+<link rel="alternate" hreflang="de" href="https://tanen.eu/docs/de/bluetooth-sensors.html">
+<link rel="alternate" hreflang="ar" href="https://tanen.eu/docs/ar/bluetooth-sensors.html">
+<link rel="alternate" hreflang="x-default" href="https://tanen.eu/docs/bluetooth-sensors.html">
+<link rel="stylesheet" href="assets/css/docs.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="appbar">
+  <div class="wrap">
+    <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"><svg viewBox="2 8 44 52" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"><path d="M 12 18 C 12 12, 36 12, 36 18 C 36 22, 32 24, 32 26 C 38 28, 42 34, 42 42 C 42 52, 34 56, 24 56 C 14 56, 6 52, 6 42 C 6 34, 10 28, 16 26 C 16 24, 12 22, 12 18 Z"/><ellipse cx="24" cy="18" rx="10" ry="3"/><path d="M 14 32 Q 18 38 22 32 Q 26 42 30 32"/></svg></span><span><img src="assets/img/tanenbase-wordmark.svg" alt="TanenBase" width="114" height="17"><small>Docs</small></span></a>
+    <nav class="lang lang-bar" aria-label="Language"><a href="bluetooth-sensors.html" lang="en" dir="ltr" hreflang="en" aria-current="true"><span aria-hidden="true">EN</span><span class="sr-only">English</span></a><a href="de/bluetooth-sensors.html" lang="de" dir="ltr" hreflang="de"><span aria-hidden="true">DE</span><span class="sr-only">Deutsch</span></a><a href="ar/bluetooth-sensors.html" lang="ar" dir="rtl" hreflang="ar">العربية</a></nav><nav class="topnav" aria-label="Main site"><a href="https://tanen.eu/en/">Main site</a><a class="setup" href="https://tanen.eu/setup/">Set up</a></nav>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="docnav"><svg class="ico-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M4 6.5h16M4 12h16M4 17.5h16"/></svg><svg class="ico-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg><span>Menu</span></button>
+  </div>
+</header>
+<nav class="lang lang-row" aria-label="Language"><a href="bluetooth-sensors.html" lang="en" dir="ltr" hreflang="en" aria-current="true"><span aria-hidden="true">EN</span><span class="sr-only">English</span></a><a href="de/bluetooth-sensors.html" lang="de" dir="ltr" hreflang="de"><span aria-hidden="true">DE</span><span class="sr-only">Deutsch</span></a><a href="ar/bluetooth-sensors.html" lang="ar" dir="rtl" hreflang="ar">العربية</a></nav>
+<div class="wrap layout">
+<div class="docnav" id="docnav">
+<form class="search js-only" role="search" onsubmit="return false"><label for="q">Search</label><input id="q" type="search" autocomplete="off" placeholder="for example battery"><p id="qstatus" role="status"></p><ul class="results" id="results"></ul></form>
+<nav aria-label="Documentation"><h2>Start</h2><ul><li><a href="index.html">Overview</a></li><li><a href="what-you-need.html">What you need</a></li></ul><h2>Build</h2><ul><li><a href="assemble.html">Assemble TanenBase</a></li><li><a href="3d-model.html">3D model and downloads</a></li></ul><h2>Scale</h2><ul><li><a href="steinberg-sbs-pf-150.html">Steinberg SBS-PF-150</a></li><li><a href="own-platform.html">Your own platform</a></li></ul><h2>Set up</h2><ul><li><a href="setup.html">Set up and calibrate</a></li><li><a href="bluetooth-sensors.html" aria-current="page">Bluetooth sensors</a></li><li><a href="firmware.html">Install or update firmware</a></li></ul><h2>Connect</h2><ul><li><a href="ttn.html">Register in The Things Network</a></li><li><a href="tanen-webhook.html">Connect to Tanen</a></li><li><a href="beep.html">Connect to BEEP</a></li><li><a href="beelogger.html">Connect to beelogger</a></li></ul><h2>Read</h2><ul><li><a href="tanen-app.html">The Tanen web app</a></li><li><a href="android-app.html">The Tanen Android app</a></li></ul><h2>Help</h2><ul><li><a href="troubleshooting.html">Troubleshooting and care</a></li></ul><ul class="tech"><li><a href="technical.html">For developers: technical documentation</a></li></ul></nav>
+</div>
+<main id="main" tabindex="-1">
+<h1>Bluetooth sensors</h1><p class="lead">Optional. Up to three small radio sensors also measure temperature and humidity in the hive and outside. The scale works without them.</p>
+<nav class="toc" aria-labelledby="toc-h"><h2 id="toc-h">On this page</h2><ul><li><a href="#which">Which sensor</a></li><li><a href="#add">Add a sensor</a></li><li><a href="#problems">If something is wrong</a></li><li><a href="#know">Good to know</a></li></ul></nav><h2 id="which">Which sensor</h2><p>The <strong>SwitchBot Outdoor Meter</strong>. It has its own battery and needs no wire. You can use at most <strong>2 inside</strong> the hive and <strong>1 outside</strong>.</p>
+<h2 id="add">Add a sensor</h2><ol class="steps"><li><h3 id="find-the-bluetooth-address">Find the Bluetooth address</h3><p>It has twelve characters in pairs, like <code>AA:BB:CC:DD:EE:FF</code>. TanenBase can read it from a QR code on a sticker, or you type it in.</p></li><li><h3 id="connect-to-tanenbase">Connect to TanenBase</h3><p><a href="setup.html#connect">As for setup</a>: red button, <span class="ui">Connect</span>.</p></li><li><h3 id="switch-it-on">Switch it on</h3><p>Go to the tab <span class="ui">Extended</span>. Set <span class="ui">Use Bluetooth sensors</span> to On. Then set <span class="ui">Sensor 1</span> to On.</p></li><li><h3 id="enter-the-address">Enter the address</h3><p>Type it in, or tap <span class="ui">Scan QR</span> and hold the sticker in front of the camera.</p></li><li><h3 id="say-where-it-is">Say where it is</h3><p>Choose <span class="ui">Inside the hive</span> or <span class="ui">Outside</span>.</p></li><li><h3 id="save">Save</h3><p>Tap <span class="ui">Save sensors</span>. After a few seconds, values and the word <span class="ui">Received</span> appear under the sensor.</p><figure class="phone"><img src="assets/img/setup-ext.jpg" width="540" height="1715" loading="lazy" alt="Tab Extended: sensor 1 inside the hive with 34.6 °C, 58 % humidity, 95 % battery"><figcaption>Example values and an example address.</figcaption></figure></li></ol><h2 id="problems">If something is wrong</h2><div class="tablewrap" tabindex="0" role="group" aria-label="Table: You see"><table class="stack"><thead><tr><th scope="col">You see</th><th scope="col">What to do</th></tr></thead><tbody><tr><td data-l="You see">Not found</td><td data-l="What to do">Move the sensor closer, check its battery, check the address.</td></tr><tr><td data-l="You see">A button is grey</td><td data-l="What to do">The place is taken: 2 inside and 1 outside at most.</td></tr><tr><td data-l="You see">Please save</td><td data-l="What to do">You typed a new address. Save it first.</td></tr></tbody></table></div><h2 id="know">Good to know</h2><ul><li>TanenBase asks the sensors only when it sends. Weight and temperature are sent even if a sensor is missing.</li><li>The outside sensor replaces the outside temperature on the platforms.</li><li>Each sending takes a few seconds longer and needs more than twice the energy. <a href="setup.html#life">Battery life</a></li><li>BEEP and Tanen have no field for the humidity of a second inside sensor. Its temperature is shown.</li></ul>
+<nav class="pager" aria-label="Previous and next page"><a class="prev" rel="prev" href="setup.html"><span>Previous</span>Set up and calibrate</a><a class="next" rel="next" href="firmware.html"><span>Next</span>Install or update firmware</a></nav>
+</main>
+</div>
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div><h2>TanenBase</h2><p>Peace of mind for your hive. Open-source hive scale for weight and temperature.</p></div>
+      <div><h2>More</h2><ul><li><a href="https://tanen.eu/en/">Main site</a></li><li><a href="https://tanen.eu/setup/">Set up TanenBase</a></li><li><a href="technical.html">Technical documentation</a></li></ul></div>
+      <div><h2>Contact</h2><ul><li><a href="mailto:info@tanen.eu">info@tanen.eu</a></li><li><a href="https://wa.me/message/XIM36YFLUUZTF1" rel="noopener">WhatsApp</a></li><li><a href="https://github.com/hmd83/tanen" rel="noopener">Project on GitHub</a></li></ul></div>
+    </div>
+    <div class="foot-bar"><span>Apache License 2.0 — use it, change it, pass it on, commercially as well.</span><span><a href="https://tanen.eu/impressum.html">Legal notice</a> <a href="https://tanen.eu/datenschutz.html">Privacy</a></span><span>© 2026 TanenBase by Hussein Daj</span></div>
+  </div>
+</footer>
+<script src="assets/js/search-index.js"></script>
+<script src="assets/js/docs.js"></script>
+</body>
+</html>
